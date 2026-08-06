@@ -1,0 +1,15 @@
+# Dataset
+data/*.csv
+
+# Generated output
+Fraud_Detection_Result.csv
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
